@@ -1,0 +1,8 @@
+astropy
+ccdproc
+astroscrappy
+astroquery
+numpy
+matplotlib
+jupyterlab
+pytest
